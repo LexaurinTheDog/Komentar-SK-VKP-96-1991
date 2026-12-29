@@ -46,6 +46,11 @@ Pojem usporiadateľ je pre zákon kľúčový, pretože práve na neho sa viažu
 
 Rozlíšenie medzi právnickou a fyzickou osobou má význam najmä pre § 7, podľa ktorého obec môže uložiť pokutu len usporiadateľovi, ktorý je právnickou osobou. Pri § 3 ods. 4 je zasa rozhodujúce, či usporadúvanie podujatí vyplýva z poslania, predmetu činnosti alebo podnikania usporiadateľa.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Usam/1/2019](https://obcan.justice.sk/content/public/item/aa23fb90-62fa-4eda-943c-760fe4366e7c) — 7. 8. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Usam-1-2019.md)
+  > „Rozsah pôsobnosti vymedzený najmä § 1 ods. 2 a ods. 3 zákona SNR č. 96/1991 Zb. je široký a presnú hranica pojmu „verejné kultúrne podujatie“ nemožno gramatickým výkladom jednoznačne zistiť. Takto ustanovená dikcia môže v právnej praxi spôsobovať problém určiť rozdiel medzi verejným kultúrnym podujatím a voľnou pouličnou aktivitou. Z ust. § 2 zákona SNR č. 96/1991 Zb. možno vyvodiť, že verejné kultúrne podujatie sa organizuje jeho usporiadaním t.j. má spravidla väčší rozsah a ide o organizovanú činnosť, ktorá má vytvoriť aj podmienky pre jej uskutočnenie a pre účasť verejnosti. Naopak voľná pouličná aktivita je založená na individuálnej osobnej umeleckej prezentácii, bez vytvárania osobitných podmienok na jej uskutočnenie.“
+
 ### § 3
 
 **Znenie predpisu:**
@@ -183,3 +188,8 @@ Odsek 1 obsahuje **úplnú výnimku**: na podujatia v priestoroch ozbrojených s
 Odsek 2 obsahuje **čiastočnú výnimku**: ustanovenie § 3 (oznamovacia povinnosť) sa nevzťahuje na produkcie bez vstupného na verejných priestranstvách, ktoré na tento účel určila obec. Musia byť splnené obe podmienky súčasne – produkcia je bez vstupného a koná sa na priestranstve, ktoré obec na tento účel určila. Ostatné ustanovenia zákona sa na takéto produkcie vzťahujú; obec môže vykonávať dozor a usporiadateľ zodpovedá za poriadok podľa § 5 ods. 1. Keďže v tomto prípade oznámenie chýba, dozor podľa § 6 ods. 1 sa nemôže týkať súladu s oznámením.
 
 *Príklad:* Pouličný hudobník hrá bez vstupného na námestí, ktoré mesto určilo pre pouličné produkcie – nemusí podávať oznámenie. Ak by vyberal vstupné alebo hral na inom mieste, oznamovacia povinnosť by sa na neho vzťahovala.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Usam/1/2019](https://obcan.justice.sk/content/public/item/aa23fb90-62fa-4eda-943c-760fe4366e7c) — 7. 8. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Usam-1-2019.md)
+  > „Pokiaľ ide o ust. § 8 ods. 2 zák. SNR č. 96/1991 Zb. kasačný súd poukazuje na to, že sa vzťahuje k pojmovo vymedzeným verejným kultúrnym podujatiam v ust. § 1 ods. 1 písm. a/-e/ a ods. 2 zák. SNR č. 96/1991 Zb., bez vstupného na účelovo určených verejných priestranstvách obce, t.j. kde nemôže dôjsť ku konfliktu s inými chránenými záujmami (pozn. na spôsob Hidepark Nitra - Kultúrne centrum).“

@@ -37,7 +37,7 @@ Ku každej jednotke sa uvádza doslovné znenie a výklad; kde to pomáha, aj kr
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256. Výklad vychádza zo samotného textu zákona a jeho poznámok pod čiarou, bez komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie.**
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256. Výklad vychádza zo samotného textu zákona a jeho poznámok pod čiarou, bez komerčných právnych databáz. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).**
 
 ## Licencia
 
