@@ -32,6 +32,14 @@ Druhým znakom je **verejná prístupnosť**, ktorú odsek 3 spája s tým, že 
 
 Pôsobnosť zákona je ďalej zúžená výnimkami v § 8 (podujatia v priestoroch ozbrojených síl a ozbrojených zborov; produkcie bez vstupného na určených verejných priestranstvách vo vzťahu k § 3).
 
+<a name="jud-sk-dc215e4711333b2a17da"></a>
+
+**Hranica medzi podujatím a pouličnou aktivitou.** Najvyšší súd v bodoch 23 až 25 spojil výklad § 1 s úlohou usporiadateľa podľa § 2. Rozlišoval organizované vytváranie podmienok na účasť verejnosti a individuálny umelecký prejav bez osobitných podmienok. Preskúmavané nariadenie sa uplatňovalo iba mimo pôsobnosti zákona. Zaradenie konkrétnej produkcie preto zostalo otázkou individuálneho posúdenia.
+
+[NS SR · 3Usam/1/2019 · 7. 8. 2019 · ECLI:SK:NSSR:2019:1016201176.1](judikatura/NS-SR-3Usam-1-2019.md)
+
+> „23. Rozsah pôsobnosti vymedzený najmä § 1 ods. 2 a ods. 3 zákona SNR č. 96/1991 Zb. je široký a presnú hranica pojmu „verejné kultúrne podujatie“ nemožno gramatickým výkladom jednoznačne zistiť. Takto ustanovená dikcia môže v právnej praxi spôsobovať problém určiť rozdiel medzi verejným kultúrnym podujatím a voľnou pouličnou aktivitou.“
+
 ### § 2
 
 **Znenie predpisu:**
